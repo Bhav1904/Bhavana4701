@@ -40,4 +40,4 @@ decisions.
 ---
 
 ## Connect With Me
-[LinkedIn](your linkedin url here)
+https://www.linkedin.com/in/bhavana-gurajala/
