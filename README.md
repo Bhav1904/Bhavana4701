@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Bhavana 👋
 
-<!--
-**Bhavana4701/Bhavana4701** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Analyst | M.S. Information Systems, George Mason University**
 
-Here are some ideas to get you started:
+📍 Fairfax, VA | 📧 gvnbhavana@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+Business Analyst with 1.5+ years of experience in data validation, 
+requirements gathering, SQL querying, gap analysis, and stakeholder 
+reporting. Passionate about turning complex data into clear business 
+decisions.
+
+---
+
+## Technical Skills
+- **Business Analysis:** Requirements Gathering, Gap Analysis, UAT, Process Mapping
+- **Data:** SQL, MySQL, Python (Pandas, NumPy), Excel
+- **Cloud:** AWS (EC2, S3, RDS)
+- **Tools:** JIRA, Confluence, Microsoft Office, Google Workspace
+- **Methodologies:** Agile/Scrum, SDLC
+
+---
+
+## Certifications
+- IBM Business Analyst Professional Certificate — 2026
+- Google Data Analytics Professional Certificate — 2026
+- Machine Learning Specialization, Stanford/DeepLearning.AI — 2026
+- AWS Cloud Practitioner Essentials — 2025
+
+---
+
+## Projects
+- SQL Data Validation Project
+- Customer Sentiment Analysis
+- Business Requirements Documentation Template
+- ETL Pipeline Testing Framework
+
+---
+
+## Connect With Me
+[LinkedIn](your linkedin url here)
