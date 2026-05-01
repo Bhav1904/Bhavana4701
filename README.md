@@ -7,7 +7,7 @@
 ---
 
 ## About Me
-Business Analyst with 1.5+ years of experience in data validation, 
+Business Analyst with 2+ years of experience in data validation, 
 requirements gathering, SQL querying, gap analysis, and stakeholder 
 reporting. Passionate about turning complex data into clear business 
 decisions.
